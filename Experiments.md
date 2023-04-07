@@ -117,6 +117,7 @@ GCA_000010485.1_ASM1048v1_genomic
 GCA_000010745.1_ASM1074v1_genomic
 GCA_000010765.1_ASM1076v1_genomic
 GCA_000013265.1_ASM1326v1_genomic
+```
 
 ### Fungi 20 (RefSeq assembly accession)
 
@@ -180,5 +181,3 @@ SRR039191
 SRR039193
 SRR039628   
 ```
-
-
