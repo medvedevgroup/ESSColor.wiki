@@ -1,7 +1,7 @@
 Dataset accession numbers
 ===
 
-### E.coli 100 (GenBank assembly accession number)
+### E.coli 100 (GenBank assembly accession number listed)
 ```
 GCA_000005845.2_ASM584v2_genomic
 GCA_000007445.1_ASM744v1_genomic
@@ -119,7 +119,7 @@ GCA_000010765.1_ASM1076v1_genomic
 GCA_000013265.1_ASM1326v1_genomic
 ```
 
-### Fungi 20 (RefSeq (release 97) assembly accession number)
+### Fungi 20 (RefSeq (release 97) assembly accession number listed)
 
 ```
 GCF_000001985.1_JCVI-PMFA1-2.0_genomic
@@ -158,7 +158,7 @@ ERR3452574
 ERR3452699
 ```
 
-### Human RNA-Seq 19 (SRA accession number)
+### Human RNA-Seq 19 (SRA accession number listed)
 
 ```
 SRR014494
