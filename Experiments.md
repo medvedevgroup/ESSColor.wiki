@@ -1,7 +1,7 @@
 Dataset accession numbers
 ===
 
-### E.coli 100 (GenBank assembly accession)
+### E.coli 100 (GenBank assembly accession number)
 ```
 GCA_000005845.2_ASM584v2_genomic
 GCA_000007445.1_ASM744v1_genomic
@@ -105,7 +105,7 @@ GCA_000931565.1_ASM93156v1_genomic
 GCA_000952955.1_EcRV308Chr_genomic
 ```
 
-### E.coli 10 (GenBank assembly accession)
+### E.coli 10 (GenBank assembly accession number)
 ```
 GCA_000005845.2_ASM584v2_genomic
 GCA_000007445.1_ASM744v1_genomic
@@ -119,7 +119,7 @@ GCA_000010765.1_ASM1076v1_genomic
 GCA_000013265.1_ASM1326v1_genomic
 ```
 
-### Fungi 20 (RefSeq assembly accession)
+### Fungi 20 (RefSeq (release 97) assembly accession number)
 
 ```
 GCF_000001985.1_JCVI-PMFA1-2.0_genomic
@@ -145,8 +145,7 @@ GCF_000027005.1_ASM2700v1_genomic
 ```
 
 
-
-### Human gut microbiome 9 (ENA accession)
+### Human gut microbiome 9 (ENA Project accession PRJEB33098 and study accession ERP115863) (ENA accession number listed)
 ```
 ERR3450203
 ERR3450229
@@ -159,7 +158,7 @@ ERR3452574
 ERR3452699
 ```
 
-### Human RNA-Seq 19 (SRA accession)
+### Human RNA-Seq 19 (SRA accession number)
 
 ```
 SRR014494
